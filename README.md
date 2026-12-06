@@ -1,5 +1,7 @@
 # Table Extraction Pro
 
+[![CI](https://github.com/huss-huss/table-extraction-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/huss-huss/table-extraction-pro/actions/workflows/ci.yml)
+
 Extract tables from PDFs (and table structure from images) into CSV, JSON,
 HTML or Excel. A learned detector (Microsoft's Table Transformer, TATR) and
 two rule-based parsers (Camelot, Tabula) run behind one interface; when more
